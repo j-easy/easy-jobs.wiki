@@ -47,9 +47,9 @@ java -cp "lib/*:jobs/*:drivers/h2/*" \
   org.jeasy.jobs.server.JobServer
 ```
 
-If you are on windows, you have to use ';' as classpath separator.
+**Note:** If you are on windows, you have to use ';' as classpath separator.
 
-In the previous command, H2 database is used. You can choose another supported database by including its driver in the classpath instead. For example, to use mysql, run the following command:
+In the previous command, H2 database is used. H2 is fine for testing but not recommended for production use. You can choose another [supported database](https://github.com/j-easy/easy-jobs/wiki/database-support) by including its driver in the classpath instead. For example, to use MySQL, run the following command:
 
 ```
 java -cp "lib/*:jobs/*:drivers/mysql/*" \
