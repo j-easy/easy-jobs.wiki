@@ -35,3 +35,34 @@ The distribution contains the following directories:
 * `lib`: contains core jars of Easy Jobs server
 * `drivers`: contains the driver of each supported database
 * `jobs`: contains jars of the jobs you want to run. This is optional, all you need is to have them in the classpath when you run the server.
+
+## Run the job server
+
+To run the server, you can use the following command:
+
+```
+java -cp "lib/*:jobs/*:drivers/h2/*" \
+ -Deasy.jobs.server.jobs.config.file=path/to/deployment/descriptor \
+ -Deasy.jobs.server.config.database.init=true \
+  org.jeasy.jobs.server.JobServer
+```
+
+If you are on windows, you have to use ';' as classpath separator.
+
+In the previous command, H2 database is used. You can choose another supported database by including its driver in the classpath instead. For example, to use mysql, run the following command:
+
+```
+java -cp "lib/*:jobs/*:drivers/mysql/*" \
+ -Deasy.jobs.server.jobs.config.file=path/to/deployment/descriptor \
+ -Deasy.jobs.server.config.database.init=true \
+ -Deasy.jobs.database.config.file=path/to/database/properties
+  org.jeasy.jobs.server.JobServer
+```
+
+In this case, you have to specify the path to the database properties file. For example `database.properties`:
+
+```
+easy.jobs.database.config.url=jdbc:mysql://localhost:3306/test
+easy.jobs.database.config.user=root
+easy.jobs.database.config.password=root
+```
