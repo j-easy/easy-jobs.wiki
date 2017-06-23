@@ -10,7 +10,10 @@ The job server exposes the following REST endpoints:
 Posting a new job request requires at least to specify the `JobId` parameter. Job parameters should be posted as JSON payload. Here is an example:
 
 ```json
-$>curl -X POST -H "Content-Type: application/json" --data '{"jobId":"1", "name":"world"}' localhost:8080/requests
+$>curl -X POST \
+ -H "Content-Type: application/json" \
+ --data '{"jobId":"1", "name":"world"}' \
+ localhost:8080/requests
 ```
 
 This will request an execution of the job with `jobId=1` with parameter `name=world`.
