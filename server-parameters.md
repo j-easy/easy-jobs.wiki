@@ -10,4 +10,4 @@ The Job server can be configured with the following parameters:
 |easy.jobs.database.config.file|yes|Path to database properties. This is optional only for H2 database|
 |server.port|no|REST API server port. Default to `8080`|
 
-All parameters can be passed a system properties when starting the server's JVM.
+All parameters can be passed as system properties when starting the server's JVM.
