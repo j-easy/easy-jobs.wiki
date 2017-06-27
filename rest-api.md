@@ -7,7 +7,7 @@ The job server exposes the following REST endpoints:
 |/requests|POST|Post a new job request|
 |/executions|GET|Get all job executions|
 
-Posting a new job request requires at least to specify the `JobId` parameter. Job parameters should be posted as JSON payload. Here is an example:
+Posting a new job request requires to specify at least the `JobId` parameter. Job parameters should be posted as JSON payload. Here is an example:
 
 ```json
 $>curl -X POST \
