@@ -11,4 +11,4 @@
 * Get involved
   * [Release notes](https://github.com/j-easy/easy-jobs/releases)
   * [Issue tracker](https://github.com/j-easy/easy-jobs/issues)
-  * [[Technical notes|technical-notes]
+  * [[Technical notes|technical-notes]]
