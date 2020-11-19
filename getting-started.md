@@ -21,7 +21,7 @@ Currently, tests require each supported database server to be running. It is pla
 Easy Jobs is released in a single distribution file that you can get from the [releases](https://github.com/j-easy/easy-jobs/releases) page. Download the latest release and unzip it. You should get a directory with the following content:
 
 ```shell
-$>cd easy-jobs-dist-0.2
+$>cd easy-jobs-dist-0.4
 $>tree -d
 ├── conf
 ├── drivers
